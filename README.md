@@ -1,0 +1,2 @@
+Esse repositório pertence ao aluno Matheus Dias Lima e foi criado para as aulas de Programação para Dispositivos Móveis.
+Nesta disciplina, foi desenvolvida uma aplicação mobile usando a tecnologia React Native e seus componentes.
