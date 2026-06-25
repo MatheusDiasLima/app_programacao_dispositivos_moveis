@@ -1,0 +1,2 @@
+Esta é uma aplicação para armazenar uma lista de produtos, podendo remover cada item individualmente ou remover todos simultaneamente. 
+Este pequeno projeto foi feito durante as aulas de Programação para Dispositivos Móveis, usando o React Native e Redux.
